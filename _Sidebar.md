@@ -9,7 +9,7 @@
 3. [Experience Requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 
 ## Prototypes & Evaluation
-1. [Low Fidelity]
+1. [Low Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
 2. [Medium Fidelity]
 3. [High Fidelity]
 
