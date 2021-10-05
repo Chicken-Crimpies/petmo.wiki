@@ -9,10 +9,9 @@
 3. [User Requirements]
 
 ## Prototypes & Evaluation
-1. [Overview]
-2. [Low Fidelity]
-3. [Medium Fidelity]
-4. [High Fidelity]
+1. [Low Fidelity]
+2. [Medium Fidelity]
+3. [High Fidelity]
 
 ## Meetings and Stand-Ups
 1. [Week 8 Stand-Up](https://github.com/Chicken-Crimpies/petmo/wiki/Week-8-Stand-Up)
