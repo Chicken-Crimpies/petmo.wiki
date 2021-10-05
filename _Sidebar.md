@@ -6,7 +6,7 @@
 ## Design Process
 1. [Summary of the Problem Space](https://github.com/Chicken-Crimpies/petmo/wiki/Summary-of-Problem-Space)
 2. [Process]
-3. [User Stories]
+3. [User Requirements]
 
 ## Prototypes & Evaluation
 1. [Overview]
