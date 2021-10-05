@@ -3,7 +3,7 @@
 # Welcome
 
 TO DO:
-- Update banner <br>
+- Update below paragraphs (thinking to remove?) <br>
 
 This wiki will serve as the platform for the ongoing documentation of work the team has completed and is currently engaged in. Employing both strong visual aids and contextualized detail, the team aims to use this as a compliment to other parts of the prototype – explaining how the prototype came to be, and why it is the way it is. Considering this all-encompassing nature, the team has distilled three broad areas for which the platform will be used. <br>
 <br>
