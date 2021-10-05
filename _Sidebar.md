@@ -20,10 +20,10 @@
 
 ## Research
 1. [Consolidation of Research]()
-2. [Interview Process and Insights]
-3. [Observational Research]
-4. [Evaluation of Existing Solutions]
-5. [Academic Studies and Published Research]
+2. [Interview Process and Insights](https://github.com/Chicken-Crimpies/petmo/wiki/Interview-Process-and-Insights)
+3. [Observational Research](https://github.com/Chicken-Crimpies/petmo/wiki/Observational-Research)
+4. [Evaluation of Existing Solutions](https://github.com/Chicken-Crimpies/petmo/wiki/Evaluation-of-Existing-Solutions)
+5. [Academic Studies and Published Research](https://github.com/Chicken-Crimpies/petmo/wiki/Academic-Studies-and-Published-Research)
 
 ## The Team
 1. [Team Overview](https://github.com/Chicken-Crimpies/petmo/wiki/The-Team)
