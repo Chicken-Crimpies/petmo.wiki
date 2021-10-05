@@ -15,7 +15,7 @@
 4. [High Fidelity]
 
 ## Meetings and Stand-Ups
-1. [Week 8 Stand-Up]()
+1. [Week 8 Stand-Up](https://github.com/Chicken-Crimpies/petmo/wiki/Week-8-Stand-Up)
 2. [Week 10 Stand-Up]
 3. [Weekly Meeting Minutes]()
 
