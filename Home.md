@@ -7,7 +7,7 @@ TO DO:
 
 This wiki will serve as the platform for the ongoing documentation of work the team has completed and is currently engaged in. Employing both strong visual aids and contextualized detail, the team aims to use this as a compliment to other parts of the prototype – explaining how the prototype came to be, and why it is the way it is. Considering this all-encompassing nature, the team has distilled three broad areas for which the platform will be used. <br>
 <br>
-**Purpose One: Consolidation of Evidence** <br>
+**Purpose One: Consolidation of Research** <br>
 This section serves to consolidate the significant volume of domain research previously conducted. As such, the key insights extracted from this research and the evidence gathered will be presented here. These insights serve to inform the design process of the prototype. <br>
 
 **Purpose Two: Overview of the Design Process** <br>
