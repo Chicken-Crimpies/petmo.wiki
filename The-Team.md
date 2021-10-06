@@ -1,7 +1,6 @@
 TO DO:<br>
 - Reduce the amount of text (smaller bios) <br>
 - Insert photos for team members <br>
-- Make page more attractive <br>
 
 ## Thomas Trebilcock 
 Thomas is currently in his final semester of Bachelor of Computer Science, whilst working as an academic tutor for COMP3506 (Algorithms & Data Structures) at the University of Queensland. Thomas’s strengths are both design and functionality application, whilst also communicating very clearly within his team. In his team, his main duties are to coordinate and lead the project whilst also assisting with other duties that require attention across the span of the project, such as assisting with UX, UI and more.  These duties provide him with an opportunity to lead a team of highly skilled individuals whilst also developing and finishing a high quality project. Thomas’s goal for this project is to understand the problem space to the maximum extent and design a solution that effectively addresses it. 
