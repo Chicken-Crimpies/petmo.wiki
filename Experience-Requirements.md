@@ -8,7 +8,7 @@ Over the course of conducting user evaluations, the set of experience requiremen
 ![](https://i.ibb.co/Vpg0K3G/Lofi-Experience-Requirements.png)
 
 ## Medium Fidelity Experience Requirements
-
+![](https://i.ibb.co/Fhb0JT5/Slide5.jpg)
 
 ## High Fidelity Experience Requirements
 
