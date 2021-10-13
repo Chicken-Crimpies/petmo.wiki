@@ -15,15 +15,22 @@ During evaluation, UX problems are analysed immediately following user testing, 
 Following evaluation, findings were distilled to three key points:
 
 1. Interaction possibilities with friends are unclear
-> _"I'm unsore of how i can interact with friends on the app"_ <br>
-> _"What is the point of friends on the app"_
+> _"I'm unsure of how I can interact with friends on the app"_ <br>
+> _"What is the point of friends on the app?"_
+> _"Can I share the pet with someone else?"_
+> _"What if I'm unavailable to walk my pet - can someone else do it?"_
 
 2. Consequences and rewards need to be obvious
 * Users were often lost in understanding the ramifications of certain actions
-> _"What happens if I don’t do my tasks” and “Where do my points go"_
+> _"What happens if I don’t do my tasks”
+> _“Where do my points go"_
+> _"How do I know whether I'm doing a good job caring for my pet?"_
+> _"What happens when I do something right?"_
+> _"How do I track my rewards?"_
 
 3. Confusion upon first use suggests instructions for initial setup are warranted
 > _"I’m not sure if this is a virtual walk or if I’m suppose to go outside for a walk"_
+> _"The home page is simple but at first glance I dont know how to use it or where to start"_
 
 ## Low Fidelity Mock-ups
 ![](https://i.ibb.co/dM0cwL0/1.png)
