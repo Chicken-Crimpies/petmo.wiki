@@ -1,4 +1,6 @@
-Test test
+In ultimately developing a final proof-of-concept prototype, the team has structured the work anticipated into three two two-week sprints. Serving as individual milestones and dates for key deliverables, these three sprints will progress the team through the stages of research, design and evaluation.  
+
+![](https://i.ibb.co/4ZYQL1h/Sprint-Plan.png)
 
 ## Sprint One
 
@@ -10,6 +12,3 @@ In the final sprint, the team aims to develop a prototype that exhibits key func
 To facilitate this understanding, the team will deliver two forms of high-fidelity prototypes. The first prototype will serve to allow users to navigate fixed pathways throughout the system, embedding an understanding of task flow. 
 
 Alongside this, the team will also develop a second functional prototype that displays location-specific content to the user. Here, key social and mobile concepts will be demonstrated, albeit in a less feature rich system. 
-
-## Sprint Summary
-![](https://i.ibb.co/4ZYQL1h/Sprint-Plan.png)
