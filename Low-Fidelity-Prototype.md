@@ -13,7 +13,7 @@ During evaluation, UX problems are analysed immediately following user testing, 
 ## Evaluation Findings
 
 * Interaction possibilities with friends are unclear
-> _"I'm unsore of how i can interact with friends on the app"_
+> _"I'm unsore of how i can interact with friends on the app"_ <br>
 > _"What is the point of friends on the app"_
 
 * Consequences and rewards need to be obvious
