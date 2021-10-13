@@ -5,7 +5,7 @@ In a practical sense, this reflects translating user experiences (i.e. what pet 
 Over the course of conducting user evaluations, the set of experience requirements embedded within each prototype iteration were refined. These requirements are presented below.
 
 ## Low Fidelity Experience Requirements
-![]https://i.ibb.co/wCr3Jpp/Exp-Reqs-V1.jpg)
+![](https://i.ibb.co/wCr3Jpp/Exp-Reqs-V1.jpg)
 
 ## Medium Fidelity Experience Requirements
 ![](https://i.ibb.co/5rnCfSc/Exp-Reqs-V2.jpg)
