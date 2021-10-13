@@ -9,7 +9,7 @@ The reason for omitting functionality to display location specific content stems
 - Emotional Impact Inspection?
 
 ## Evaluation Findings
-
+- Insert findings
 
 ## Medium Fidelity Mock-Ups
 ![](https://i.ibb.co/vmzD9Pt/1.png)
