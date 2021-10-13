@@ -11,5 +11,5 @@ To facilitate this understanding, the team will deliver two forms of high-fideli
 
 Alongside this, the team will also develop a second functional prototype that displays location-specific content to the user. Here, key social and mobile concepts will be demonstrated, albeit in a less feature rich system. 
 
-## Three Stage Sprint Timeline
+## Sprint Summary
 ![](https://i.ibb.co/4ZYQL1h/Sprint-Plan.png)
