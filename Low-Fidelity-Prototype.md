@@ -13,7 +13,15 @@ During evaluation, UX problems are analysed immediately following user testing, 
 ## Evaluation Findings
 
 * Interaction possibilities with friends are unclear
-> asd
+> _"I'm unsore of how i can interact with friends on the app"_
+> _"What is the point of friends on the app"_
+
+* Consequences and rewards need to be obvious
+** Users were often lost in understanding the ramifications of certain actions
+> _"What happens if I don’t do my tasks” and “Where do my points go"_
+
+* Confusion upon first use suggests instructions for initial setup are warranted
+> _"I’m not sure if this is a virtual walk or if I’m suppose to go outside for a walk"_
 
 ## Low Fidelity Mock-ups
 ![](https://i.ibb.co/dM0cwL0/1.png)
