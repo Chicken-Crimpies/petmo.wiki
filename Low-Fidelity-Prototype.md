@@ -4,7 +4,7 @@ test
 
 To evaluate the low fidelity prototype, the team employed the Rapid Iterative Testing and Evaluation (RITE) methodology. This empirical evaluation technique employs user-based testing in a fast and collaborative environment, structured in a test-and-fix cycle [1]. 
 
-In choosing RITE, the team acknowledged that it would have been difficult to meaningfully evaluate the functional aspects of the system – which were pivotal in delivering the intended social and mobile experience – via a paper prototype. As such, the benefits of RITE in effectively picking low hanging fruit and its fast turn around proved attractive. 
+In choosing RITE, the team acknowledged that it would have been difficult to meaningfully evaluate the functional aspects of the system – which were pivotal in delivering the intended social and mobile experience – via a paper prototype. As such, the benefits of RITE in effectively picking low hanging fruit and its fast turn around proved attractive [2]. 
 
 During evaluation, UX problems are analysed immediately following user testing, and changes are made on the spot accordingly. If deemed necessary, another cycle of user testing was conducted.
 
