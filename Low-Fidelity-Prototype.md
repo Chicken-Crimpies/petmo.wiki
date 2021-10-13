@@ -16,7 +16,7 @@ During evaluation, UX problems are analysed immediately following user testing, 
 > _"I'm unsore of how i can interact with friends on the app"_ <br>
 > _"What is the point of friends on the app"_
 
-* Consequences and rewards need to be obvious
+* Consequences and rewards need to be obvious <br>
 ** Users were often lost in understanding the ramifications of certain actions
 > _"What happens if I don’t do my tasks” and “Where do my points go"_
 
