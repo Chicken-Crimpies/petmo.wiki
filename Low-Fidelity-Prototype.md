@@ -18,7 +18,9 @@ Following evaluation, findings were distilled to three key points:
 > _"I'm unsure of how I can interact with friends on the app"_ <br>
 > _"What is the point of friends on the app?"_ <br>
 > _"Can I share the pet with someone else?"_ <br>
+> _"Will it know if I'm walking next to my friend?"_ <br>
 > _"What if I'm unavailable to walk my pet - can someone else do it?"_ <br>
+> _"Does it do anything other than walking"_ <br>
 
 2. Consequences and rewards need to be obvious
 * Users were often lost in understanding the ramifications of certain actions
