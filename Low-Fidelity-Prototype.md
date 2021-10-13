@@ -14,4 +14,5 @@ To evaluate the low fidelity prototype
 
 ***
 [1] Empirical evaluation methods are those that collect user data in real time during use. An example of empirical methods are those that collect quantitative user performance data (e.g. time on task), and qualitative data derived from usage observation (e.g. think-aloud remarks).
+
 [2] Hartson, R., & Pyla, P. (2012). The UX Book. Waltham: Morgan Kaufmann.
