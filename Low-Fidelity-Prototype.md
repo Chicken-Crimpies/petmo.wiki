@@ -12,6 +12,9 @@ During evaluation, UX problems are analysed immediately following user testing, 
 
 ## Evaluation Findings
 
+* Interaction possibilities with friends are unclear
+> asd
+
 ## Low Fidelity Mock-ups
 ![](https://i.ibb.co/dM0cwL0/1.png)
 ![](https://i.ibb.co/mb2Y5VH/2.png)
