@@ -12,15 +12,17 @@ During evaluation, UX problems are analysed immediately following user testing, 
 
 ## Evaluation Findings
 
-* Interaction possibilities with friends are unclear
+Following evaluation, findings were distilled to three key points:
+
+1. Interaction possibilities with friends are unclear
 > _"I'm unsore of how i can interact with friends on the app"_ <br>
 > _"What is the point of friends on the app"_
 
-* Consequences and rewards need to be obvious
+2. Consequences and rewards need to be obvious
 * Users were often lost in understanding the ramifications of certain actions
 > _"What happens if I don’t do my tasks” and “Where do my points go"_
 
-* Confusion upon first use suggests instructions for initial setup are warranted
+3. Confusion upon first use suggests instructions for initial setup are warranted
 > _"I’m not sure if this is a virtual walk or if I’m suppose to go outside for a walk"_
 
 ## Low Fidelity Mock-ups
