@@ -1,8 +1,9 @@
-The week 8 stand-up served as an opportunity for the team to report back the results of the first sprint. This represented the first of three 2-week sprints, which ultimately form a complete design cycle.
+The week 10 stand-up marked the completion of the second of three 2-week sprints and served as an opportunity to receive feedback on progress made regarding prototype evaluation and development. 
 
-This 2-week sprint was centerd on using our [domain research](https://github.com/Chicken-Crimpies/petmo/wiki/Consolidation-of-Research) (such as [interviews](https://github.com/Chicken-Crimpies/petmo/wiki/Interview-Process-and-Insights), [observational data](https://github.com/Chicken-Crimpies/petmo/wiki/Observational-Research), [existing solutions](https://github.com/Chicken-Crimpies/petmo/wiki/Evaluation-of-Existing-Solutions), and [published literature](https://github.com/Chicken-Crimpies/petmo/wiki/Academic-Studies-and-Published-Research)) to inform a clear set of [user experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements). Using these requirements, the team designed possible [domain solutions and a non-functional prototype](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype).
+During this stand-up, the team presented findings from prototype evaluations, and how these findings were used to inform a refined set of user experience requirements. Additionally, the team outlined the initial progress of the high-fidelity prototype, the key functional aspects to be simulated, and challenges that have arisen. 
 
-From this point, the team will enter its second 2-week sprint. Over this period, user evaluations, the refinement of experience requirements and prototyping iterations will occur. The results of this sprint will be presented in the [week 10 stand-up](https://github.com/Chicken-Crimpies/petmo/wiki/Week-10-Stand-Up).
+From this point, the team will enter the final 2-week sprint. During this period, user evaluations will continue, and further progress will be made in developing the final proof-of-concept prototype. In conjunction with this, work on auxiliary deliverables such as the conference poster and promotional material will commence. 
+
 
 ## Presentation Material
 
