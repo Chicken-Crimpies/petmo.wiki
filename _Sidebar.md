@@ -10,7 +10,7 @@
 
 ## Prototypes & Evaluation
 1. [Low Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
-2. [Medium Fidelity]
+2. [Medium Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
 3. [High Fidelity]
 
 ## Meetings and Stand-Ups
