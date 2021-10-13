@@ -1,7 +1,5 @@
 The conceptualisation of a low fidelity, paper prototype came about from drawing on the team’s previously conducted primary and secondary research within the problem domain. In doing this, the key objective was to lay out on paper the key interaction scenarios that would later be made functional in higher-fidelity prototype iterations.
 
-From user evaluation feedback, the team then sought to devise experience requirements that would form the bedrock of the proof-of-concept prototype. These experience recruitments were subject to refinement during each user evaluation cycle.  
-
 ## Evaluation Methodology
 
 To evaluate the low fidelity prototype, the team employed the Rapid Iterative Testing and Evaluation (RITE) methodology. This empirical evaluation technique employs user-based testing in a fast and collaborative environment, structured in a test-and-fix cycle [1]. 
