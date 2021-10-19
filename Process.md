@@ -1,6 +1,6 @@
 In developing a final proof-of-concept prototype, the team has structured the anticipated work into three two-week sprints. Serving as individual milestones and dates for key deliverables, these three sprints will progress the team through the stages of research, design and evaluation.  
 
-![](https://i.ibb.co/4ZYQL1h/Sprint-Plan.png)
+![](https://i.ibb.co/5cL3WfS/Sprint-Summary.png)
 
 ## Sprint One
 
