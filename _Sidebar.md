@@ -5,7 +5,7 @@
 
 ## Design Process
 1. [Summary of the Problem Space](https://github.com/Chicken-Crimpies/petmo/wiki/Summary-of-Problem-Space)
-2. [Process](https://github.com/Chicken-Crimpies/petmo/wiki/Process)
+2. [Process Overview](https://github.com/Chicken-Crimpies/petmo/wiki/Process)
 3. [Experience Requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 4. [Contribution Guide](https://github.com/Chicken-Crimpies/petmo/wiki/Contribution-Guide)
 
