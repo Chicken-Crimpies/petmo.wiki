@@ -4,5 +4,5 @@ The below user stories were used to assist in informing the initial set of exper
 
 ## User One: John
 
-
+![](https://i.ibb.co/7YKRND4/John-Persona.png)
 ![](https://i.ibb.co/LYcHdsW/John.png)
