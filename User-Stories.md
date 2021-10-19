@@ -6,3 +6,13 @@ The below user stories were used to assist in informing the initial set of exper
 
 ![](https://i.ibb.co/7YKRND4/John-Persona.png)
 ![](https://i.ibb.co/LYcHdsW/John.png)
+
+## User Two: Stacey
+
+![](https://i.ibb.co/rsKhbZc/Stacey-Persona.png)
+![](https://i.ibb.co/pd95983/Stacey.png)
+
+## User Three: Joanne
+
+![](https://i.ibb.co/P1cfqTw/Joanne-Persona.png)
+![](https://i.ibb.co/DDwzgm3/Joanne.png)
