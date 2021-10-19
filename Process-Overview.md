@@ -4,10 +4,13 @@ In researching the domain space, developing prototypes of varying fidelity, and 
 
 ## Sprint One
 
+The first three-week sprint was centred on the team using insights derived from the collection of domain research to inform a set of user experience requirements. In this process, the team considered a number of possible solutions to the problem space, and went about contextualising user interactions and expectations through personas and storyboards. 
+
 ### Sprint One Deliverables
 * [Consolidated findings](https://github.com/Chicken-Crimpies/petmo/wiki/Consolidation-of-Research)
-* [Initial user experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 * [User stories](https://github.com/Chicken-Crimpies/petmo/wiki/User-Stories) and [non-functional prototypes](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
+* [Initial user experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
+* [Low-fidelity prototype](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
 
 ## Sprint Two
 
