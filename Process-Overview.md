@@ -4,6 +4,8 @@ In researching the domain space, developing prototypes of varying fidelity, and 
 
 ## Sprint One
 
+### Sprint One Deliverables
+
 ## Sprint Two
 
 ## Sprint Three
