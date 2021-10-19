@@ -7,7 +7,6 @@
 1. [Summary of the Problem Space](https://github.com/Chicken-Crimpies/petmo/wiki/Summary-of-Problem-Space)
 2. [Process Overview](https://github.com/Chicken-Crimpies/petmo/wiki/Process)
 3. [Experience Requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
-4. [Contribution Guide](https://github.com/Chicken-Crimpies/petmo/wiki/Contribution-Guide)
 
 ## Prototypes & Evaluation
 1. [Low Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
@@ -25,5 +24,6 @@
 4. [Evaluation of Existing Solutions](https://github.com/Chicken-Crimpies/petmo/wiki/Evaluation-of-Existing-Solutions)
 5. [Academic Studies and Published Research](https://github.com/Chicken-Crimpies/petmo/wiki/Academic-Studies-and-Published-Research)
 
-## The Team
-1. [Team Overview](https://github.com/Chicken-Crimpies/petmo/wiki/The-Team)
+## Other
+1. [Contribution Guide](https://github.com/Chicken-Crimpies/petmo/wiki/Contribution-Guide)
+2. [Team Overview](https://github.com/Chicken-Crimpies/petmo/wiki/The-Team)
