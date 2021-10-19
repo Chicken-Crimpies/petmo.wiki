@@ -1,4 +1,4 @@
-![](https://i.ibb.co/6wbN1s8/test.png)
+![]()
 
 # Welcome
 
