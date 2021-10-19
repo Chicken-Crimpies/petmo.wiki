@@ -9,9 +9,10 @@
 3. [Experience Requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 
 ## Prototypes & Evaluation
-1. [Low Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
-2. [Medium Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
-3. [High Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/High-Fidelity)
+1. [User Stories]()
+2. [Low Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
+3. [Medium Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
+4. [High Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/High-Fidelity)
 
 ## Stand-Ups
 1. [Week 8 Stand-Up](https://github.com/Chicken-Crimpies/petmo/wiki/Week-8-Stand-Up)
