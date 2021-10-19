@@ -13,6 +13,7 @@ The first three-week sprint was centred on the team using insights derived from 
 * [Low-fidelity prototype](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
 
 ## Sprint Two
+This second sprint marked the conclusion of evaluating low and medium fidelity prototypes, and the commencement of developing a high functioning proof-of-concept prototype. During this sprint, a number of design and evaluation cycles had occurred – employing a range of evaluation techniques. This iterative cycle set inform numerous user experience requirements which the team aimed to embed within the final prototype. 
 
 ### Sprint Two Deliverables
 * [Findings from prototype evaluations](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
