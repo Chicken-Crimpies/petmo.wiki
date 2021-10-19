@@ -2,7 +2,7 @@ In gathering user insights and feedback over the course of numerous user evaluat
 
 In a practical sense, this reflects translating user experiences (i.e. what pet owners experience in reality) into a set of requirements, and embedding these requirements into the features of the Petmo system. To achieve this, the team asked ourselves _what experiences are we to deliver?_ and _how do we tailor our evaluation techniques to gauge the effectiveness of delivering these experiences?_
 
-Over the course of conducting user evaluations, the set of experience requirements embedded within each prototype iteration were refined. These requirements are presented below.
+Over the course of conducting user evaluations, the set of experience requirements to be embedded within each prototype iteration were refined.   
 
 ## Low Fidelity Experience Requirements
 ![](https://i.ibb.co/wCr3Jpp/Exp-Reqs-V1.jpg)
