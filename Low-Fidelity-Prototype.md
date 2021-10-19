@@ -11,7 +11,7 @@ During evaluation, UX problems are analysed immediately following user testing, 
 ![](https://i.ibb.co/QNpt1gz/Lofi-Evaluation-Process-Diagram.png)
 
 ## Evaluation Findings
-During evaluation, the following remarks were made by participants:
+During evaluation, the following key remarks were made by participants:
 
 1. Interaction possibilities with friends are unclear
 > _"I'm unsure of how I can interact with friends on the app"_ <br>
