@@ -5,11 +5,15 @@ In researching the domain space, developing prototypes of varying fidelity, and 
 ## Sprint One
 
 ### Sprint One Deliverables
+* [Consolidated findings](https://github.com/Chicken-Crimpies/petmo/wiki/Consolidation-of-Research)
+* [Initial user experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
+* [User stories](https://github.com/Chicken-Crimpies/petmo/wiki/User-Stories) and [non-functional prototypes](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
 
 ## Sprint Two
 
 ### Sprint Two Deliverables
-
+* [Findings from prototype evaluations](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
+* [Refined experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 
 ## Sprint Three
 In the final sprint, the team aims to develop a prototype that exhibits key functionality that is fundamental to the demonstration of core mobile and social concepts. Although not designed to solve the aforementioned problem entirely, the team acknowledges that the purpose of this prototype is to demonstrate our idea, and ultimately learn more about the domain space and context of use.
@@ -19,3 +23,5 @@ To facilitate this understanding, the team will deliver two forms of high-fideli
 Alongside this, the team will also develop a second functional prototype that displays location-specific content to the user. Here, key social and mobile concepts will be demonstrated, albeit in a less feature rich system. 
 
 ### Sprint Two Deliverables
+* [Final proof-of-concept prototype](https://github.com/Chicken-Crimpies/petmo/wiki/High-Fidelity)
+* [Conference poster and marketing material](https://github.com/Chicken-Crimpies/petmo/wiki)
