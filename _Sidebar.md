@@ -14,10 +14,9 @@
 2. [Medium Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
 3. [High Fidelity](https://github.com/Chicken-Crimpies/petmo/wiki/High-Fidelity)
 
-## Meetings and Stand-Ups
+## Stand-Ups
 1. [Week 8 Stand-Up](https://github.com/Chicken-Crimpies/petmo/wiki/Week-8-Stand-Up)
 2. [Week 10 Stand-Up](https://github.com/Chicken-Crimpies/petmo/wiki/Week-10-Stand-Up)
-3. [Weekly Meeting Minutes]()
 
 ## Research
 1. [Consolidation of Research](https://github.com/Chicken-Crimpies/petmo/wiki/Consolidation-of-Research)
