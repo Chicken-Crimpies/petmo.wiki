@@ -7,7 +7,7 @@ In researching the domain space, developing prototypes of varying fidelity, and 
 The first three-week sprint was centred on the team using insights derived from the collection of domain research to inform a set of user experience requirements. In this process, the team considered a number of possible solutions to the problem space, and went about contextualising user interactions and expectations through personas and storyboards. 
 
 ### Sprint One Deliverables
-* [Consolidated findings](https://github.com/Chicken-Crimpies/petmo/wiki/Consolidation-of-Research)
+* [Consolidated research findings](https://github.com/Chicken-Crimpies/petmo/wiki/Consolidation-of-Research)
 * [User stories](https://github.com/Chicken-Crimpies/petmo/wiki/User-Stories) and [non-functional prototypes](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
 * [Initial user experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 * [Low-fidelity prototype](https://github.com/Chicken-Crimpies/petmo/wiki/Low-Fidelity-Prototype)
@@ -16,7 +16,7 @@ The first three-week sprint was centred on the team using insights derived from 
 This second sprint marked the conclusion of evaluating low and medium fidelity prototypes, and the commencement of developing a high functioning proof-of-concept prototype. During this sprint, a number of design and evaluation cycles had occurred – employing a range of evaluation techniques. This iterative cycle set inform numerous user experience requirements which the team aimed to embed within the final prototype. 
 
 ### Sprint Two Deliverables
-* [Findings from prototype evaluations](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
+* [Medium fidelity prototype](https://github.com/Chicken-Crimpies/petmo/wiki/Medium-Fidelity)
 * [Refined experience requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 
 ## Sprint Three
