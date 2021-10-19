@@ -28,6 +28,3 @@
 
 ## The Team
 1. [Team Overview](https://github.com/Chicken-Crimpies/petmo/wiki/The-Team)
-
-## Conference & Promotional Material
-1. [Material](https://github.com/Chicken-Crimpies/petmo/wiki/Conference-Poster-and-Promotional-Material)
