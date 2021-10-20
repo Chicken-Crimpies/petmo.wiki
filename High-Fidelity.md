@@ -2,8 +2,6 @@ In developing a proof-of-concept prototype, the team sought to learn from and im
 
 In addition to this consideration, the team also aimed to design the proof-of-concept prototype while being guided by the Designing for Location Dependence framework. Here, key design decisions were made such that functionality app functionality exhibited location awareness or location specificity. One such example of a decision was the implementation of live location access (i.e. access to live GPS data) so that a user and that user’s friends can be located on a map. This implementation then opened various opportunities for social and mobile functionality – such as interacting with a friend’s pet.
 
-## Evaluation Methodology
-
 
 ## High Fidelity Mock-Ups
 
