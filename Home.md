@@ -4,7 +4,7 @@
 ![](https://i.ibb.co/n6KnyDH/DECO3500-Chicken-Crimpies-Poster.png)
 
 
-## Deployment of the Prototype
+## Deployment of the Proof-of-Concept Prototype
 
 Refer to the demo phones provided during the exhibition.
 
