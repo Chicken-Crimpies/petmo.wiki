@@ -6,6 +6,8 @@
 
 ## Supplementary Material
 
+[**Kickstarter Video**]()
+
 [**Instagram**](https://www.instagram.com/petmo.app/?utm_medium=copy_link)
 
-[**Kickstarter Video**]()
+[**Pitch Deck**](https://drive.google.com/file/d/1uM5NC2hx4CLJz_ZSRoVr8AVNpkRZAxo6/view?usp=sharing)
