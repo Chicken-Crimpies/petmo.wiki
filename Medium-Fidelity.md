@@ -21,6 +21,7 @@ User remarks and observational notes:
 > Some participants appeared baffled when a kangaroo appeared as the pet of choice. This design choice was clarified with users, explaining it was for evaluation purposes. <br/>
 > A number of participants exhibited fondness and adoration towards the pet. <br/>
 
+INSERT QUALITATIVE DATA: TIME ON TASK AND ERROR RATES
 
 ## Medium Fidelity Mock-Ups
 ![](https://i.ibb.co/vmzD9Pt/1.png)
