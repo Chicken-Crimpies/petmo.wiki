@@ -13,8 +13,7 @@ In conjunction with this collection of qualitative emotional impact data, the te
 ## Evaluation Findings
 
 Users made the following key remarks:
-> bro
-> bruh
+> test
 
 ## Medium Fidelity Mock-Ups
 ![](https://i.ibb.co/vmzD9Pt/1.png)
