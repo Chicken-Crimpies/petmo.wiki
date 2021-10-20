@@ -4,9 +4,11 @@ The reason for omitting functionality to display location specific content stems
 
 ## Evaluation Methodology
 
-- Time on tasks
-- Error rates/counts
-- Emotional Impact Inspection?
+To evaluate the medium fidelity prototype, the team sought to measure the emotional impact of using the Petmo system as indicated by changes in factors such as verbal communication, facial expressions, body language and behaviours. In order to generate meaningful data in this respect, the think-aloud technique was again applied given its applicability in “obtaining a window into the mind of the user” with respect to emotional feelings as they occur [1].
+
+In using this evaluation technique to collect emotional data, the team maintained awareness of the role cultural dependence and social factors may play in governing an individual’s willingness to communicate about emotions. As such, it was acknowledged that vocabularies and perspectives on the meaning of emotions and the appropriateness of revealing them to others differ culture to culture. 
+
+In conjunction with this collection of qualitative emotional impact data, the team also sought to simultaneously generate qualitative data as categorised by time on tasks and errors counts to assist in identifying pain-points in the interaction flow of the system. The insights from this data was used so as to ensure the flow of the system did not impede on delivering key social and mobile interactions as implemented in the high-fidelity prototype.
 
 ## Evaluation Findings
 - Insert findings
