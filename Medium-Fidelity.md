@@ -8,8 +8,6 @@ To evaluate the medium fidelity prototype, the team sought to measure the emotio
 
 In using this evaluation technique to collect emotional data, the team maintained awareness of the role cultural dependence and social factors may play in governing an individual’s willingness to communicate about emotions. As such, it was acknowledged that vocabularies and perspectives on the meaning of emotions and the appropriateness of revealing them to others differ culture to culture. 
 
-In conjunction with this collection of qualitative emotional impact data, the team also sought to simultaneously generate qualitative data as categorised by time on tasks and errors counts to assist in identifying pain-points in the interaction flow of the system. The insights from this data was used so as to ensure the flow of the system did not impede on delivering key social and mobile interactions as implemented in the high-fidelity prototype.
-
 ## Evaluation Findings
 
 User remarks and observational notes:
@@ -20,8 +18,6 @@ User remarks and observational notes:
 > “The notifications would be very irritating if they constantly pop-up throughout the day” <br/>
 > Some participants appeared baffled when a kangaroo appeared as the pet of choice. This design choice was clarified with users, explaining it was for evaluation purposes. <br/>
 > A number of participants exhibited fondness and adoration towards the pet. <br/>
-
-INSERT QUALITATIVE DATA: TIME ON TASK AND ERROR RATES
 
 ## Medium Fidelity Mock-Ups
 ![](https://i.ibb.co/vmzD9Pt/1.png)
