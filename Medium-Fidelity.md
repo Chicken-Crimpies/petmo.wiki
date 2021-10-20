@@ -13,7 +13,7 @@ In conjunction with this collection of qualitative emotional impact data, the te
 ## Evaluation Findings
 
 User remarks and observational notes:
-> "It's rather welcoming... I can see it brightening me up on a bad day"
+> "It's rather welcoming... I can see it brightening me up on a bad day" <br/>
 > “I can see myself becoming attached to it easily, just like when I play Pokemon”
 > "I find the kangaroo quite cute"
 > “It reminds me of Nintendogs… it’s something to care for especially when your situation isn’t conducive to owning a pet”
