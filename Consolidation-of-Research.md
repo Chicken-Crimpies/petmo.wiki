@@ -1,1 +1,1 @@
-![](https://i.ibb.co/6tJNxJ6/Affinity-Diagram.png)
+![](https://i.ibb.co/1nDyN1P/Affinity-Diagram.jpg)
