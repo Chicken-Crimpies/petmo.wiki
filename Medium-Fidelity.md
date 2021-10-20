@@ -11,7 +11,10 @@ In using this evaluation technique to collect emotional data, the team maintaine
 In conjunction with this collection of qualitative emotional impact data, the team also sought to simultaneously generate qualitative data as categorised by time on tasks and errors counts to assist in identifying pain-points in the interaction flow of the system. The insights from this data was used so as to ensure the flow of the system did not impede on delivering key social and mobile interactions as implemented in the high-fidelity prototype.
 
 ## Evaluation Findings
-- Insert findings
+
+Users made the following key remarks:
+> bro
+> bruh
 
 ## Medium Fidelity Mock-Ups
 ![](https://i.ibb.co/vmzD9Pt/1.png)
