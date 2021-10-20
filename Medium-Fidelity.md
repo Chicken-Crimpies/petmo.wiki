@@ -14,12 +14,12 @@ In conjunction with this collection of qualitative emotional impact data, the te
 
 User remarks and observational notes:
 > "It's rather welcoming... I can see it brightening me up on a bad day" <br/>
-> “I can see myself becoming attached to it easily, just like when I play Pokemon”
-> "I find the kangaroo quite cute"
-> “It reminds me of Nintendogs… it’s something to care for especially when your situation isn’t conducive to owning a pet”
-> “The notifications would be very irritating if they constantly pop-up throughout the day”
-> Some participants appeared baffled when a kangaroo appeared as the pet of choice. This design choice was clarified with users, explaining it was for evaluation purposes. 
-> A number of participants exhibited fondness and adoration towards the pet
+> “I can see myself becoming attached to it easily, just like when I play Pokemon”<br/>
+> "I find the kangaroo quite cute" <br/>
+> “It reminds me of Nintendogs… it’s something to care for especially when your situation isn’t conducive to owning a pet” <br/>
+> “The notifications would be very irritating if they constantly pop-up throughout the day” <br/>
+> Some participants appeared baffled when a kangaroo appeared as the pet of choice. This design choice was clarified with users, explaining it was for evaluation purposes. <br/>
+> A number of participants exhibited fondness and adoration towards the pet. <br/>
 
 
 ## Medium Fidelity Mock-Ups
