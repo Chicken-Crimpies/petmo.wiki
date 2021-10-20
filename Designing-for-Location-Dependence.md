@@ -14,6 +14,6 @@ Intended to assist designers who are tackling the issues of designing for wide a
 
 
 ***
-[1] Location-aware: knowing where your participants are at any given time.
-[2] Location-specific: designing for/within a given location.
+[1] Location-aware: knowing where your participants are at any given time. <br />
+[2] Location-specific: designing for/within a given location.<br />
 [3] Macdonald, Lorna (2017). Designing for Location Dependence - A Framework. The University of Queensland: Lorna Macdonald.
