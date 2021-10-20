@@ -1,1 +1,1 @@
-test
+![](https://i.ibb.co/6tJNxJ6/Affinity-Diagram.png)
