@@ -5,6 +5,8 @@ Intended to assist designers who are tackling the issues of designing for wide a
 * **Framework:** _looking at the issues surrounding the design of a location dependent experience and the broader information gathering process_
 * **Experience:** _areas of consideration in designing experiences, and providing tools, methods and approaches that can be employed during this process_
 
+![](https://i.ibb.co/W5BCchv/diagram.png)
+
 ***
 [1] Location-aware: knowing where your participants are at any given time.
 [2] Location-specific: designing for/within a given location
