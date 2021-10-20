@@ -6,7 +6,7 @@
 ## Design Process
 1. [Summary of the Problem Space](https://github.com/Chicken-Crimpies/petmo/wiki/Summary-of-Problem-Space)
 2. [Process Overview](https://github.com/Chicken-Crimpies/petmo/wiki/Process-Overview)
-3. [Designing for Location Dependence] (https://github.com/Chicken-Crimpies/petmo/wiki/Designing-for-Location-Dependence)
+3. [Designing for Location Dependence](https://github.com/Chicken-Crimpies/petmo/wiki/Designing-for-Location-Dependence)
 3. [Experience Requirements](https://github.com/Chicken-Crimpies/petmo/wiki/Experience-Requirements)
 
 ## Prototypes & Evaluation
