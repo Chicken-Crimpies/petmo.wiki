@@ -10,7 +10,7 @@ Refer to the demo phones provided during the exhibition.
 
 ## Supplementary Material
 
-[**Kickstarter Video**]()
+[**Kickstarter Video**](https://youtu.be/bJcHN6cE0AA)
 
 [**Instagram**](https://www.instagram.com/petmo.app/?utm_medium=copy_link)
 
