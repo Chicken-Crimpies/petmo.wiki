@@ -29,5 +29,3 @@ Alongside this, the team will also develop a second functional prototype that di
 ### Sprint Two Deliverables
 * [Final proof-of-concept prototype](https://github.com/Chicken-Crimpies/petmo/wiki/High-Fidelity)
 * [Conference poster and marketing material](https://github.com/Chicken-Crimpies/petmo/wiki)
-
-## Use of Location Framework
