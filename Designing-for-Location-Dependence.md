@@ -2,7 +2,7 @@ Throughout the design process, the team employed the Designing for Location Depe
 
 Intended to assist designers who are tackling the issues of designing for wide audiences with different devices across various environments, the framework is divided into two sections: 
 
-* **Framework:** _looking at the issues surrounding the design of a location dependent experience and the broader information gathering process_
+* **Foundation:** _looking at the issues surrounding the design of a location dependent experience and the broader information gathering process_
 * **Experience:** _areas of consideration in designing experiences, and providing tools, methods and approaches that can be employed during this process_
 
 <p align="center">
