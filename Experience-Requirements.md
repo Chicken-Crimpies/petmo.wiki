@@ -5,10 +5,10 @@ In a practical sense, this reflects translating user experiences (i.e. what pet 
 Over the course of conducting user evaluations, the set of experience requirements to be embedded within each prototype iteration were refined.   
 
 ## Low Fidelity Experience Requirements
-![](https://i.ibb.co/wCr3Jpp/Exp-Reqs-V1.jpg)
+![](https://i.ibb.co/DC8tkPK/Exp-Req-Low.png)
 
 ## Medium Fidelity Experience Requirements
-![](https://i.ibb.co/5rnCfSc/Exp-Reqs-V2.jpg)
+![](https://i.ibb.co/2txWtTX/Exp-Req-Med.png)
 
 ## High Fidelity Experience Requirements
 
