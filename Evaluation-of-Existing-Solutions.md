@@ -35,5 +35,5 @@ After completing this case study, it is clear that our team can extract signific
   <img src="https://i.ibb.co/tHS76yy/Pokemon-go.png" />
 </p>
 
-### 
+*** 
 [1] Althoff, T., White, R., & Horvitz, E. (2016). Influence of Pokémon Go on Physical Activity: Study and Implications. Journal Of Medical Internet Research, 18(12), e315. doi: 10.2196/jmir.6759
