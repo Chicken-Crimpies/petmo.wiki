@@ -22,3 +22,16 @@ After critiquing this pre-existing solution, PARO has exemplified how it can inc
 
 
 ## Pokémon Go
+
+In addition to the aforementioned design solutions, the team also sought to investigate applications that have significant design elements pertaining to location awareness and location specificity. Here, Pokémon Go was identified to exhibit these characteristics, while also presenting concept of virtual animals. 
+
+In evaluating the social, mobile and location dependent aspects of Pokemon Go, it was clear that the system instilled a sense of belonging amongst users, while also facilitating conversations with strangers and social ties. In unpacking this, the role for players to go outside into the world promoted interactions with other people, and other players. Here, users engaged with the app had a common goal that they can converse about, and being encouraged to go to physical locations, social interaction was facilitated between players. 
+
+Pokémon Go is heavily mobile oriented and favours physical locations where there is a higher density of people. It does this by having a higher quantity and likelihood of Pokémon spawning, which includes rarer Pokémon. A 2016 paper about Pokémon Go explored the mobile opportunities of the application as well as the implications that it had on an individuals physical activity, detailing that, “Although many interventions are found to be ineffective at increasing physical activity or reaching inactive populations, there have been anecdotal reports of increased physical activity due to novel mobile games that embed game play in the physical world” [1]. Pokémon Go integrates mobile opportunities, and promotes moving to different physical locations in a very coherent manner, and is definitely a quintessential application in the mobile computing space. 
+
+After completing this case study, it is clear that our team can extract significant insights from the design of Pokémon Go, especially regarding the social and mobile integration that works seamlessly. The key pieces of design that our team is likely to use moving forward are: augmented reality, providing incentives for players to move to actual physical locations, as well as trying to connect players based on their physical location. 
+
+![https://i.ibb.co/tHS76yy/Pokemon-go.png]
+
+### 
+[1] Althoff, T., White, R., & Horvitz, E. (2016). Influence of Pokémon Go on Physical Activity: Study and Implications. Journal Of Medical Internet Research, 18(12), e315. doi: 10.2196/jmir.6759
