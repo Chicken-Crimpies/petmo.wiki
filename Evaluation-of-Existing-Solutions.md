@@ -6,6 +6,10 @@ The insights generated from AIBO should be noted for this project in that it eff
 
 A signification shortfall of the AIBO design was that it appeared to detract responsibilities and emotional connection between the user and their relationships in the life. In this sense, it appeared as though users become obsessive with their AIBO pet, thus negating any potential benefits when addressing the problem space. Although an insightful consideration when designing potential future solutions, the team acknowledged that this occurrence was likely due to the target user demographic of the AIBO pet; socially isolated elderly individuals (eldercare). Here, the team recognised that given the limited social interactions these individuals experience on a day-to-day basis, individuals overcompensate with obsessive behaviour. 
 
+<p align="center">
+  <img src="https://i.ibb.co/t3z0PkJ/AIBO.png" />
+</p>
+
 ## PARO Therapeutic Robot
 
 
