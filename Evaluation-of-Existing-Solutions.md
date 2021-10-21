@@ -31,7 +31,9 @@ Pokémon Go is heavily mobile oriented and favours physical locations where ther
 
 After completing this case study, it is clear that our team can extract significant insights from the design of Pokémon Go, especially regarding the social and mobile integration that works seamlessly. The key pieces of design that our team is likely to use moving forward are: augmented reality, providing incentives for players to move to actual physical locations, as well as trying to connect players based on their physical location. 
 
-![https://i.ibb.co/tHS76yy/Pokemon-go.png]
+<p align="center">
+  <img src="https://i.ibb.co/tHS76yy/Pokemon-go.png" />
+</p>
 
 ### 
 [1] Althoff, T., White, R., & Horvitz, E. (2016). Influence of Pokémon Go on Physical Activity: Study and Implications. Journal Of Medical Internet Research, 18(12), e315. doi: 10.2196/jmir.6759
