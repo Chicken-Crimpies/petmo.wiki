@@ -5,5 +5,5 @@ In addition to this consideration, the team also aimed to design the proof-of-co
 
 ## High Fidelity Mock-Ups
 
-![](https://i.ibb.co/VS1h0jg/2.png)
 ![](https://i.ibb.co/LSnfYFx/1.png)
+![](https://i.ibb.co/VS1h0jg/2.png)
