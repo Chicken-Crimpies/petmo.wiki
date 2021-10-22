@@ -14,14 +14,21 @@ In using these evaluation technique to collect emotional data, the team maintain
 
 ## Evaluation Findings
 
-User remarks and observational notes:
+Key user remarks:
 > "It's rather welcoming... I can see it brightening me up on a bad day" <br/>
 > “I can see myself becoming attached to it easily, just like when I play Pokemon”<br/>
 > "I find the kangaroo quite cute" <br/>
 > “It reminds me of Nintendogs… it’s something to care for especially when your situation isn’t conducive to owning a pet” <br/>
 > “The notifications would be very irritating if they constantly pop-up throughout the day” <br/>
+
+Observational notes:
+> A number of participants exhibited fondness and adoration towards the pet. <br/>
 > Some participants appeared baffled when a kangaroo appeared as the pet of choice. This design choice was clarified with users, explaining it was for evaluation purposes. <br/>
 > A number of participants exhibited fondness and adoration towards the pet. <br/>
+> Respondents noted a sense of commitment instilled by the application. Upon elaboration, these participants suggested that by having control over the virtual pet, they felt responsible to look after it. <br/>
+> Participants mentioned that owning the virtual pet could fit amongst their daily routine, and the reminders helped to reinforce this.
+> A key element users appreciated was Petmo’s integration with their social networks. Here, users indicated they were looking forward to meeting with friends and their pets in-person
+> Users also made suggestions to implement posting functionality (i.e image of their pet to be shared amongst friends) and tracking of their walks (i.e. Strava like functionality)
 
 ## Medium Fidelity Mock-Ups
 ![](https://i.ibb.co/vmzD9Pt/1.png)
