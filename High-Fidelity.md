@@ -15,7 +15,13 @@ Upon the conclusion of the demo period, participants were asked to report back t
 Key findings from user feedback include:
 
 > * A key functionality that received wide praise was the incorporation of Facebook as a means to connect with friends also on the system. Here, users noted the ability to send and receive notifications such as walk invites were a great incentive to meet in-person with their pets
-> ** asdsa
+> * One suggestion to improve this functionality is the ability to record walks and post images across social networks
+> * An additional suggestion was to implement a recommended walk routes from a user’s current location. Here, users may be directed to the nearest pet friendly park, or to a park where other users are currently located
+> <br/>
+> * Towards the end of the demo period, users indicated that the range of possible interaction opportunities were limited. Here, the team acknowledged that three interactions scenarios were implemented (feeding, walking and playing). As such, the incorporation of additional opportunities for interaction were deemed a priority in future iterations of Petmo. 
+> <br/>
+> * Users also resonated with the implementation of Pet Streaks and RSPCA badges. Users noted that these features were similar in nature to those observed in other social media platforms. 
+> * Users noted that these features were strong incentives to continue looking after their pet and reinforced positive behaviour
 
 ## High Fidelity Mock-Ups
 
