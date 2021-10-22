@@ -22,9 +22,7 @@ This second sprint marked the conclusion of evaluating low and medium fidelity p
 ## Sprint Three
 In the final sprint, the team aims to develop a prototype that exhibits key functionality that is fundamental to the demonstration of core mobile and social concepts. Although not designed to solve the aforementioned problem entirely, the team acknowledges that the purpose of this prototype is to demonstrate our idea, and ultimately learn more about the domain space and context of use.
 
-To facilitate this understanding, the team will deliver two forms of high-fidelity prototypes. The first prototype will serve to allow users to navigate fixed pathways throughout the system, embedding an understanding of task flow. 
-
-Alongside this, the team will also develop a second functional prototype that displays location-specific content to the user. Here, key social and mobile concepts will be demonstrated, albeit in a less feature rich system. 
+To facilitate this understanding, the team will deliver a high-fidelity prototype that displays key social, mobile and location dependent content to the user.
 
 ### Sprint Two Deliverables
 * [Final proof-of-concept prototype](https://github.com/Chicken-Crimpies/petmo/wiki/High-Fidelity)
