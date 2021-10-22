@@ -6,7 +6,7 @@
 
 ## Deployment of the Proof-of-Concept Prototype
 
-Refer to the demo phones provided during the exhibition.
+Refer to the [releases](https://github.com/Chicken-Crimpies/petmo/releases) tab for deployment instructions.
 
 ## Supplementary Material
 
