@@ -2,6 +2,20 @@ In developing a proof-of-concept prototype, the team sought to learn from and im
 
 In addition to this consideration, the team also aimed to design the proof-of-concept prototype while being guided by the Designing for Location Dependence framework. Here, key design decisions were made such that functionality app functionality exhibited location awareness or location specificity. One such example of a decision was the implementation of live location access (i.e. access to live GPS data) so that a user and that user’s friends can be located on a map. This implementation then opened various opportunities for social and mobile functionality – such as interacting with a friend’s pet.
 
+## Evaluation Methodology
+
+To evaluate the high-fidelity, proof-of-concept prototype, the team sought to place the Petmo system in users’ control over a number of consecutive days. Here, the primary objectives of this evaluation technique was to formally assess the effectiveness of Petmo in imposing a sense of responsibility for the user, accurately representing real-life duties of pet-ownership, and ultimately delivering an accurate, albeit virtual, simulation of pet-ownership.
+
+To fulfils these objects, the team employed an evaluation protocol that was reflective of a pre-launch demo run, where users were given devices with Petmo preloaded. Over the demo period, users were tasked to incorporate usage of the Petmo system and caring for their virtual pet into their daily lives. As such, users were required to complete tasks such as walking, feeding and interacting with their pet. Additionally, in order to assess social and mobile aspects of Petmo, users were encouraged to connect with friends and participate in collaborative activities such as walking together or reminding each other to feed their pet.
+
+Upon the conclusion of the demo period, participants were asked to report back their experience in using Petmo. 
+
+## Evaluation Findings
+
+Key findings from user feedback include:
+
+> * A key functionality that received wide praise was the incorporation of Facebook as a means to connect with friends also on the system. Here, users noted the ability to send and receive notifications such as walk invites were a great incentive to meet in-person with their pets
+> ** asdsa
 
 ## High Fidelity Mock-Ups
 
