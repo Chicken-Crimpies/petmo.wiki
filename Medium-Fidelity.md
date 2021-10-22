@@ -10,6 +10,8 @@ In terms of the evaluation elements of Norman’s stages-of-action model of inte
 
 In using these evaluation technique to collect emotional data, the team maintained awareness of the role cultural dependence and social factors may play in governing an individual’s willingness to communicate about emotions. As such, it was acknowledged that vocabularies and perspectives on the meaning of emotions and the appropriateness of revealing them to others differ culture to culture.
 
+![](https://i.ibb.co/n0sxZTH/Medium-Fidelity-Eval.png)
+
 ## Evaluation Findings
 
 User remarks and observational notes:
