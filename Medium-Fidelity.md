@@ -4,9 +4,9 @@ The reason for omitting functionality to display location specific content stems
 
 ## Evaluation Methodology
 
-To evaluate the medium fidelity prototype, the team sought to measure the emotional impact of using the Petmo system as indicated by changes in factors such as verbal communication, facial expressions, body language and behaviours amongst users. In order to generate meaningful data in this respect, the think-aloud technique was again applied given its applicability in “obtaining a window into the mind of the user” with respect to emotional feelings as they occur [1].
-
-In using this evaluation technique to collect emotional data, the team maintained awareness of the role cultural dependence and social factors may play in governing an individual’s willingness to communicate about emotions. As such, it was acknowledged that vocabularies and perspectives on the meaning of emotions and the appropriateness of revealing them to others differ culture to culture. 
+To evaluate the medium fidelity prototype, the team sought to measure the emotional impact of using the Petmo system as indicated by changes in factors such as verbal communication, facial expressions, body language and behaviours amongst users. In order to generate meaningful data in this respect, a hybrid evaluation methodology utilising Norman’s stages-of-action model of interaction, the structure of a cognitive walkthrough alongside and the think-aloud technique were applied. These evaluation techniques were deemed relevant in evaluating the medium-fidelity prototype given their applicability in “obtaining a window into the mind of the user” with respect to emotional feelings as they occur [1].
+In terms of the evaluation elements of Norman’s stages-of-action model of interaction, users perceive, interpret, and evaluate outcomes with respect to goals and perceptions of the system state. As such, the interaction success of a system is evaluated by comparing outcomes with the original goals. In conjunction with this evaluation technique, the team also employed questions from a cognitive walkthrough framework.  
+In using these evaluation technique to collect emotional data, the team maintained awareness of the role cultural dependence and social factors may play in governing an individual’s willingness to communicate about emotions. As such, it was acknowledged that vocabularies and perspectives on the meaning of emotions and the appropriateness of revealing them to others differ culture to culture.
 
 ## Evaluation Findings
 
