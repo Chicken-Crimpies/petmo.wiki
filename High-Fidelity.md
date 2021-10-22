@@ -6,7 +6,7 @@ In addition to this consideration, the team also aimed to design the proof-of-co
 
 To evaluate the high-fidelity, proof-of-concept prototype, the team considered the use of heuristics. A key challenge that was identified early on was that there are limited evaluation methodologies that can discover problems specific to groupware – namely systems fundamentally rely on collaboration. 
 
-One such solution that addressed this problem is a set of heuristics that have been adapted for groupware and based on the mechanics of collaboration. Here, the authors of this methodology adapted Nielsen’s heuristic evaluation methodology which was designed originally for single user applications, to help inspectors rapidly and effectively identify problems within groupware systems.
+One such solution that addressed this problem is a set of heuristics that have been adapted for groupware and based on the mechanics of collaboration. Here, the authors of this methodology adapted Nielsen’s heuristic evaluation methodology which was designed originally for single user applications, to help inspectors rapidly and effectively identify problems within groupware systems [1].
 
 
 ## High Fidelity Mock-Ups
