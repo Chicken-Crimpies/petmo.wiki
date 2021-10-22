@@ -13,3 +13,6 @@ One such solution that addressed this problem is a set of heuristics that have b
 
 ![](https://i.ibb.co/LSnfYFx/1.png)
 ![](https://i.ibb.co/VS1h0jg/2.png)
+
+***
+[1] Baker, K., Greenberg, S., & Gutwin, C. (2001). Heuristic Evaluation of Groupware Based on the Mechanics of Collaboration. Proceedings of the 8th IFIP International Conference on Engineering for Human-Computer Interaction (pp. 123-140). Alberta: EHCI.
